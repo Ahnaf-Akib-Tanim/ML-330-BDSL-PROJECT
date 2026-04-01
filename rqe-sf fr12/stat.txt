@@ -1,0 +1,29 @@
+==========================================
+       BDSL RECOGNITION STATISTICS        
+==========================================
+
+COMBINED VIEW RESULTS:
+------------------------------------------
+Total Test Samples:  15696
+Right Predictions:   5189
+Wrong Predictions:   10507
+Accuracy:            33.06%
+Word Error Rate:     66.94%
+
+FRONTAL VIEW RESULTS:
+------------------------------------------
+Total Test Samples:  7826
+Right Predictions:   3886
+Wrong Predictions:   3940
+Accuracy:            49.65%
+Word Error Rate:     50.35%
+
+LATERAL VIEW RESULTS:
+------------------------------------------
+Total Test Samples:  7870
+Right Predictions:   1303
+Wrong Predictions:   6567
+Accuracy:            16.56%
+Word Error Rate:     83.44%
+
+==========================================

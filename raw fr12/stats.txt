@@ -1,0 +1,14 @@
+COMBINED RESULTS:
+Total Samples: 15696
+Correct: 6119 | Wrong: 9577
+Accuracy: 38.98% | Word Error Rate (WER): 61.02%
+
+FRONTAL VIEW RESULTS:
+Total Samples: 7826
+Correct: 4375 | Wrong: 3451
+Accuracy: 55.90% | Word Error Rate (WER): 44.10%
+
+LATERAL VIEW RESULTS:
+Total Samples: 7870
+Correct: 1744 | Wrong: 6126
+Accuracy: 22.16% | Word Error Rate (WER): 77.84%
